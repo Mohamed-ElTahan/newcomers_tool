@@ -1,0 +1,4 @@
+# ignore output folder and private files
+/build
+/dist
+/installer_output
