@@ -10,11 +10,11 @@ Compression=lzma
 SolidCompression=yes
 
 [Files]
-Source: "dist\RecruitPro\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "M:\millitary\newcomers_tool\output\main\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
 
 [Icons]
-Name: "{group}\منظومة ادخال السجلات"; Filename: "{app}\RecruitPro.exe"; IconFilename: "{app}\icon.ico"
-Name: "{autodesktop}\منظومة ادخال السجلات"; Filename: "{app}\RecruitPro.exe"; IconFilename: "{app}\icon.ico"; Tasks: desktopicon
+Name: "{group}\منظومة ادخال السجلات"; Filename: "{app}\main.exe"; IconFilename: "{app}\icon.ico"
+Name: "{autodesktop}\منظومة ادخال السجلات"; Filename: "{app}\main.exe"; IconFilename: "{app}\icon.ico"; Tasks: desktopicon
 
 [Tasks]
 Name: "desktopicon"; Description: "إنشاء اختصار على سطح المكتب"; GroupDescription: "خيارات إضافية:"; Flags: unchecked

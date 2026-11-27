@@ -2,3 +2,6 @@
 /build
 /dist
 /installer_output
+/output
+/session_records.db
+/user_learning_memory.json
